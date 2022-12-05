@@ -4,6 +4,7 @@ Tegemist on Sissejuhatus Erialasse aine raames valminud veebilehega, mille eesm�
 
 Tiimiliiketeks olid Kristjan Noormets, Mona Tolmats ja Johanna Kasenurm. 
 Tiimisisene tööjaotus oli järgmine:
+
 Kristjan - veebilehe ülesehitus, JavaScript
 Mona - veebilehe ülesehitus, CSS
 Johanna - veebilehe ülesehitus, sisu ja tekstid
